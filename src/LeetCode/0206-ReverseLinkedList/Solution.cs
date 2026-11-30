@@ -1,7 +1,6 @@
 // 206. Reverse Linked List (Easy)
 // https://leetcode.com/problems/reverse-linked-list/
 // Run the tests: .\check.ps1 206
-using System.Xml.Linq;
 
 namespace LC0206_ReverseLinkedList;
 
@@ -12,13 +11,17 @@ public class Solution
 {
     public ListNode ReverseList(ListNode head)
     {
-        if (head == null || head.next == null)
-            return head;
+        ListNode prev = null;
+        var curr = head;
 
-        var newHead = ReverseList(head.next);
-        head.next.next = head;
-        head.next = null;
+        while (curr != null)
+        {
+            var next = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
+        }
 
-        return newHead;
+        return prev;
     }
 }
