@@ -6,27 +6,45 @@ namespace LC0155_MinStack;
 // Every operation must be O(1).
 public class MinStack
 {
+    private Stack<int> _stack;
+    private Stack<int> _min_stack;
+
+
     public MinStack()
     {
+        _stack = new Stack<int>();
+        _min_stack = new Stack<int>();
     }
 
     public void Push(int val)
     {
-        throw new NotImplementedException();
+        _stack.Push(val);
+
+        if (_min_stack.Count == 0 || _min_stack.Peek() > val)
+            _min_stack.Push(val);
+        else
+            _min_stack.Push(_min_stack.Peek());
     }
 
     public void Pop()
     {
-        throw new NotImplementedException();
+        if (_stack.Count == 0) return;
+
+        _stack.Pop();
+        _min_stack.Pop();
     }
 
     public int Top()
     {
-        throw new NotImplementedException();
+        // Methods pop, top and getMin operations will always be called on non-empty stacks.
+
+        return _stack.Peek();
     }
 
     public int GetMin()
     {
-        throw new NotImplementedException();
+        // Methods pop, top and getMin operations will always be called on non-empty stacks.
+
+        return _min_stack.Peek();
     }
 }
