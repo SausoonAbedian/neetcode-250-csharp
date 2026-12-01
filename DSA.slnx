@@ -236,6 +236,7 @@
     <Project Path="src/LeetCode/1406-StoneGameIII/1406-StoneGameIII.csproj" />
     <Project Path="src/LeetCode/1448-CountGoodNodes/1448-CountGoodNodes.csproj" />
     <Project Path="src/LeetCode/1462-CourseScheduleIV/1462-CourseScheduleIV.csproj" />
+    <Project Path="src/LeetCode/1472-DesignBrowserHistory/1472-DesignBrowserHistory.csproj" />
     <Project Path="src/LeetCode/1489-CriticalEdgesInMst/1489-CriticalEdgesInMst.csproj" />
     <Project Path="src/LeetCode/1584-MinCostConnectPoints/1584-MinCostConnectPoints.csproj" />
     <Project Path="src/LeetCode/1631-PathWithMinimumEffort/1631-PathWithMinimumEffort.csproj" />

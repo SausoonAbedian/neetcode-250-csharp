@@ -376,4 +376,5 @@ There is no shared project. When a problem needs `ListNode` or `TreeNode`, that 
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | [0485-MaxConsecutiveOnes](src/LeetCode/0485-MaxConsecutiveOnes/Solution.cs) |
 | 1299 | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy | [1299-ReplaceElements](src/LeetCode/1299-ReplaceElements/Solution.cs) |
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | [0707-DesignLinkedList](src/LeetCode/0707-DesignLinkedList/Solution.cs) |
+| 1472 | [Design Browser History](https://leetcode.com/problems/design-browser-history/) | Medium | [1472-DesignBrowserHistory](src/LeetCode/1472-DesignBrowserHistory/Solution.cs) |
 
