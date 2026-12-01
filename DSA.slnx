@@ -254,6 +254,7 @@
     <Project Path="src/LeetCode/3133-MinimumArrayEnd/3133-MinimumArrayEnd.csproj" />
   </Folder>
   <Folder Name="/NeetCode/">
+    <Project Path="src/NeetCode/DoublyLinkedLists/DoublyLinkedLists.csproj" />
     <Project Path="src/NeetCode/DynamicArrays/DynamicArrays.csproj" />
     <Project Path="src/NeetCode/SinglyLinkedLists/SinglyLinkedLists.csproj" />
     <Project Path="src/NeetCode/Stacks/Stacks.csproj" />
