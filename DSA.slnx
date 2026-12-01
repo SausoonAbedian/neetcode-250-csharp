@@ -193,6 +193,7 @@
     <Project Path="src/LeetCode/0704-BinarySearch/0704-BinarySearch.csproj" />
     <Project Path="src/LeetCode/0705-DesignHashSet/0705-DesignHashSet.csproj" />
     <Project Path="src/LeetCode/0706-DesignHashMap/0706-DesignHashMap.csproj" />
+    <Project Path="src/LeetCode/0707-DesignLinkedList/0707-DesignLinkedList.csproj" />
     <Project Path="src/LeetCode/0721-AccountsMerge/0721-AccountsMerge.csproj" />
     <Project Path="src/LeetCode/0735-AsteroidCollision/0735-AsteroidCollision.csproj" />
     <Project Path="src/LeetCode/0739-DailyTemperatures/0739-DailyTemperatures.csproj" />

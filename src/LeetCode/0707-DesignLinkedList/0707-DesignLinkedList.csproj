@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>LC0707_DesignLinkedList</RootNamespace>
+  </PropertyGroup>
+</Project>
