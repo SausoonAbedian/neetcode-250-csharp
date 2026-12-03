@@ -258,6 +258,7 @@
   <Folder Name="/NeetCode/">
     <Project Path="src/NeetCode/DoublyLinkedLists/DoublyLinkedLists.csproj" />
     <Project Path="src/NeetCode/DynamicArrays/DynamicArrays.csproj" />
+    <Project Path="src/NeetCode/Queues/Queues.csproj" />
     <Project Path="src/NeetCode/SinglyLinkedLists/SinglyLinkedLists.csproj" />
     <Project Path="src/NeetCode/Stacks/Stacks.csproj" />
     <Project Path="src/NeetCode/StaticArrays/StaticArrays.csproj" />
