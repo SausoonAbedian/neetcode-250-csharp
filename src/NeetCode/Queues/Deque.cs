@@ -4,11 +4,11 @@
 //
 // Implement a double-ended queue (deque) of integers:
 //   Deque()              initializes an empty deque.
-//   bool IsEmpty()       true if the deque is empty, otherwise false.
-//   void Append(int v)   inserts v at the end (right side).
-//   void AppendLeft(int v) inserts v at the front (left side).
-//   int Pop()            removes and returns the element at the end; -1 if empty.
-//   int PopLeft()        removes and returns the element at the front; -1 if empty.
+//   bool isEmpty()       true if the deque is empty, otherwise false.
+//   void append(int v)   inserts v at the end (right side).
+//   void appendleft(int v) inserts v at the front (left side).
+//   int pop()            removes and returns the element at the end; -1 if empty.
+//   int popleft()        removes and returns the element at the front; -1 if empty.
 //
 // Every operation should run in O(1) time.
 namespace Queues;
@@ -41,12 +41,12 @@ public class Deque
         _tail.Prev = _head;
     }
 
-    public bool IsEmpty()
+    public bool isEmpty()
     {
         return _head.Next == _tail;
     }
 
-    public void Append(int value)
+    public void append(int value)
     {
         var node = new DoublyLinkedListNode(value);
 
@@ -56,7 +56,7 @@ public class Deque
         _tail.Prev = node;
     }
 
-    public void AppendLeft(int value)
+    public void appendleft(int value)
     {
         var node = new DoublyLinkedListNode(value);
 
@@ -66,13 +66,13 @@ public class Deque
         _head.Next = node;
     }
 
-    public int Pop()
+    public int pop()
     {
         var curr = -1;
 
-        if (IsEmpty())
+        if (isEmpty())
             return curr;
-        
+
         curr = _tail.Prev.Value;
 
         _tail.Prev.Prev.Next = _tail;
@@ -81,11 +81,11 @@ public class Deque
         return curr;
     }
 
-    public int PopLeft()
+    public int popleft()
     {
         var curr = -1;
 
-        if (IsEmpty())
+        if (isEmpty())
             return curr;
 
         curr = _head.Next.Value;
