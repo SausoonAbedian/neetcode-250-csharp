@@ -286,3 +286,29 @@ public void SameUrlVisitedTwice()
     Assert.Equal("a.com", b.Back(1));
     Assert.Equal("a.com", b.Forward(2));
 }
+
+@@ 1700 | Number of Students Unable to Eat Lunch | Easy | lc | number-of-students-unable-to-eat-lunch | | StudentsUnableToEatLunch
+## Solution
+public class Solution
+{
+    // students[j] is the j-th student in the queue (0 = circular, 1 = square).
+    // sandwiches[i] is the i-th sandwich in the stack (i = 0 is the top).
+    // The front student takes the top sandwich if they prefer it, otherwise
+    // they go to the end of the queue. Return how many students cannot eat.
+    public int CountStudents(int[] students, int[] sandwiches)
+    {
+        throw new NotImplementedException();
+    }
+}
+## Tests
+private static int Run(int[] students, int[] sandwiches) => new Solution().CountStudents(students, sandwiches);
+
+[Fact] public void Example1() => Assert.Equal(0, Run([1, 1, 0, 0], [0, 1, 0, 1]));
+[Fact] public void Example2() => Assert.Equal(3, Run([1, 1, 1, 0, 0, 1], [1, 0, 0, 0, 1, 1]));
+[Fact] public void SingleMatch() => Assert.Equal(0, Run([0], [0]));
+[Fact] public void SingleMismatch() => Assert.Equal(1, Run([1], [0]));
+[Fact] public void AllSamePreferenceMatches() => Assert.Equal(0, Run([1, 1, 1], [1, 1, 1]));
+[Fact] public void NobodyWantsTopSandwich() => Assert.Equal(4, Run([0, 0, 0, 0], [1, 0, 0, 0]));
+[Fact] public void StuckPartWay() => Assert.Equal(2, Run([0, 0, 1, 1], [0, 0, 0, 1]));
+[Fact] public void ReorderingNeeded() => Assert.Equal(0, Run([1, 0, 1, 0], [0, 0, 1, 1]));
+[Fact] public void StuckAfterRotation() => Assert.Equal(1, Run([1, 1, 0], [0, 1, 0]));
