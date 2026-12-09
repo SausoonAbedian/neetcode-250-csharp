@@ -261,6 +261,7 @@
     <Project Path="src/NeetCode/DynamicArrays/DynamicArrays.csproj" />
     <Project Path="src/NeetCode/FactorialRecursionOneBranch/FactorialRecursionOneBranch.csproj" />
     <Project Path="src/NeetCode/FibonacciRecursionTwoBranch/FibonacciRecursionTwoBranch.csproj" />
+    <Project Path="src/NeetCode/InsertionSort/InsertionSort.csproj" />
     <Project Path="src/NeetCode/Queues/Queues.csproj" />
     <Project Path="src/NeetCode/SinglyLinkedLists/SinglyLinkedLists.csproj" />
     <Project Path="src/NeetCode/Stacks/Stacks.csproj" />
