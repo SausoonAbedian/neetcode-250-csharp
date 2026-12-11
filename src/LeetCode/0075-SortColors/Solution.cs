@@ -8,6 +8,20 @@ public class Solution
 {
     public void SortColors(int[] nums)
     {
-        throw new NotImplementedException();
+        var items = new int[3];
+
+        foreach (var item in nums)
+            items[item]++;
+
+        var p = 0;
+
+        for (var i = 0; i < items.Length; i++)
+        {
+            for (var j = 0; j < items[i]; j++)
+            {
+                nums[p] = i;
+                p++;
+            }
+        }
     }
 }
