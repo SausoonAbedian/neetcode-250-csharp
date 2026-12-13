@@ -15,7 +15,23 @@ public class Solution : GuessGame
 
     public int GuessNumber(int n)
     {
-        throw new NotImplementedException();
+        var low = 1;
+        var high = n;
+
+        while (low <= high)
+        {
+            var mid = low + (high - low) / 2;
+            var res = guess(mid);
+
+            if (res == 1)
+                low = mid + 1;
+            else if (res == -1)
+                high = mid - 1;
+            else
+                return mid;
+        }
+
+        return -1;
     }
 }
 
