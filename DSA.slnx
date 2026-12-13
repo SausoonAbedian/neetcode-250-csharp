@@ -258,6 +258,7 @@
   </Folder>
   <Folder Name="/NeetCode/">
     <Project Path="src/NeetCode/BinarySearch/BinarySearch.csproj" />
+    <Project Path="src/NeetCode/BinarySearchRange/BinarySearchRange.csproj" />
     <Project Path="src/NeetCode/BucketSort/BucketSort.csproj" />
     <Project Path="src/NeetCode/DoublyLinkedLists/DoublyLinkedLists.csproj" />
     <Project Path="src/NeetCode/DynamicArrays/DynamicArrays.csproj" />
