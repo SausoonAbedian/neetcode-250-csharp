@@ -260,6 +260,7 @@
     <Project Path="src/NeetCode/BinarySearch/BinarySearch.csproj" />
     <Project Path="src/NeetCode/BinarySearchRange/BinarySearchRange.csproj" />
     <Project Path="src/NeetCode/BinarySearchTrees/BinarySearchTrees.csproj" />
+    <Project Path="src/NeetCode/BSTInsertRemove/BSTInsertRemove.csproj" />
     <Project Path="src/NeetCode/BinaryTrees/BinaryTrees.csproj" />
     <Project Path="src/NeetCode/BucketSort/BucketSort.csproj" />
     <Project Path="src/NeetCode/DoublyLinkedLists/DoublyLinkedLists.csproj" />

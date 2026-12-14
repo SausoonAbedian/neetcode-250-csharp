@@ -8,7 +8,7 @@ public class TreeNode
     public TreeNode Left { get; set; }
     public TreeNode Right { get; set; }
 
-    public TreeNode(int val, TreeNode left, TreeNode right)
+    public TreeNode(int val, TreeNode left = null, TreeNode right = null)
     {
         Value = val;
         Left = left;
