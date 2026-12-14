@@ -35,7 +35,7 @@ public class InsertAndRemove
     public TreeNode Remove(TreeNode root, int val)
     {
         if (root == null)
-            return root;
+            return null;
 
         if (val < root.Value)
             root.Left = Remove(root.Left, val);
