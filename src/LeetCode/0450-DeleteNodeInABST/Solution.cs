@@ -8,6 +8,37 @@ public class Solution
 {
     public TreeNode DeleteNode(TreeNode root, int key)
     {
-        throw new NotImplementedException();
+        if (root == null)
+            return null;
+
+        if (key < root.val)
+            root.left = DeleteNode(root.left, key);
+        else if (key > root.val)
+            root.right = DeleteNode(root.right, key);
+        else
+        {
+            if (root.left == null)
+                return root.right;
+            else if (root.right == null)
+                return root.left;
+            else
+            {
+                var min = FindMinNode(root.right);
+                root.val = min.val;
+                root.right = DeleteNode(root.right, min.val);
+            }
+        }
+
+        return root;
+    }
+
+    private TreeNode FindMinNode(TreeNode root)
+    {
+        var curr = root;
+
+        while (curr != null && curr.left != null)
+            curr = curr.left;
+
+        return curr;
     }
 }
