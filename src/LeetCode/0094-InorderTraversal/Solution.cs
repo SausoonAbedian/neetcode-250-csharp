@@ -11,6 +11,18 @@ public class Solution
 {
     public IList<int> InorderTraversal(TreeNode root)
     {
-        throw new NotImplementedException();
+        var result = new List<int>();
+        Dfs(root, result);
+        return result;
+    }
+
+    private void Dfs(TreeNode root, List<int> result)
+    {
+        if (root == null)
+            return;
+
+        Dfs(root.left, result);
+        result.Add(root.val);
+        Dfs(root.right, result);
     }
 }
