@@ -263,6 +263,7 @@
     <Project Path="src/NeetCode/BSTInsertRemove/BSTInsertRemove.csproj" />
     <Project Path="src/NeetCode/BinaryTrees/BinaryTrees.csproj" />
     <Project Path="src/NeetCode/BucketSort/BucketSort.csproj" />
+    <Project Path="src/NeetCode/DepthFirstSearch/DepthFirstSearch.csproj" />
     <Project Path="src/NeetCode/DoublyLinkedLists/DoublyLinkedLists.csproj" />
     <Project Path="src/NeetCode/DynamicArrays/DynamicArrays.csproj" />
     <Project Path="src/NeetCode/FactorialRecursionOneBranch/FactorialRecursionOneBranch.csproj" />
