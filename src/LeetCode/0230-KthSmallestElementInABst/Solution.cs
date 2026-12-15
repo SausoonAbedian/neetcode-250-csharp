@@ -8,6 +8,20 @@ public class Solution
 {
     public int KthSmallest(TreeNode root, int k)
     {
-        throw new NotImplementedException();
+        return KthSmallest(root, ref k);
+    }
+
+    private int KthSmallest(TreeNode root, ref int k)
+    {
+        if (root == null) return 0;
+
+        var left = KthSmallest(root.left, ref k);
+        if (k == 0) return left;
+        k--;
+        if (k == 0) return root.val;
+        var right = KthSmallest(root.right, ref k);
+        if (k == 0) return right;
+
+        return 0;
     }
 }
